@@ -1,2 +1,6 @@
 Hello
+<<<<<<< HEAD
 Bye
+=======
+Home-1
+>>>>>>> feature-1
